@@ -1,0 +1,108 @@
+/* App.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  min-height: 100vh;
+}
+
+.card {
+  background: white;
+  width: 100%;
+  max-width: 900px;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+}
+
+h1 {
+  font-size: 38px;
+  color: #111827;
+}
+
+.subtitle {
+  margin-top: 10px;
+  color: #6b7280;
+}
+
+.searchBox {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.searchBox input {
+  flex: 1;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 16px;
+}
+
+.searchBox button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 0 28px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.searchBox button:hover {
+  background: #1e40af;
+}
+
+.results {
+  margin-top: 40px;
+}
+
+.results h2 {
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 18px;
+}
+
+.box {
+  background: #f8fafc;
+  border-radius: 15px;
+  padding: 22px;
+  border: 1px solid #e5e7eb;
+  transition: 0.3s;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.box span {
+  display: block;
+  color: #6b7280;
+  margin-bottom: 10px;
+}
+
+.box strong {
+  font-size: 22px;
+  color: #111827;
+}
